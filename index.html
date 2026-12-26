@@ -226,39 +226,32 @@
     font-size:0.95rem;
     line-height:1.55;
   }
-  .audience-list{
+  .start-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .start-card{
+    background:var(--bg);
+    padding:34px 30px;
     display:flex;
     flex-direction:column;
+    align-items:flex-start;
   }
-  .audience-row{
-    display:grid;
-    grid-template-columns:60px 1.3fr 1.7fr;
-    gap:28px;
-    padding:30px 0;
-    border-top:1px solid var(--line);
-    align-items:baseline;
-  }
-  .audience-row:last-child{ border-bottom:1px solid var(--line); }
-  .audience-num{
-    font-family:'Fraunces', serif;
-    color:var(--ochre);
-    font-size:1.1rem;
-  }
-  .audience-row h3{
-    font-size:1.25rem;
-    font-weight:500;
-  }
-  .audience-row p{
-    color:#4A463D;
-    font-size:0.96rem;
-    line-height:1.6;
-  }
+  .start-card h3{ font-size:1.35rem; line-height:1.25; }
+  .start-card ul{ margin:18px 0 0; padding-left:18px; color:#3A362F; font-size:0.96rem; line-height:1.55; }
+  .start-card li + li{ margin-top:6px; }
+  .start-card li::marker{ color:var(--ochre); }
+  .start-card p{ margin-top:18px; color:#4A463D; font-size:0.96rem; line-height:1.65; }
+  .start-card .start-q{ font-family:'Fraunces', serif; font-style:italic; font-size:1.12rem; line-height:1.5; color:var(--ink); }
+  .start-card a{ margin-top:auto; text-align:center; }
+  .start-card p:last-of-type{ margin-bottom:24px; }
   @media (max-width:700px){
-    .audience-row{
-      grid-template-columns:1fr;
-      gap:8px;
-    }
-    .audience-num{ order:-1; }
+    .start-grid{ grid-template-columns:1fr; }
+    .start-card{ padding:28px 20px; }
+    .start-card a{ width:100%; }
   }
 
   /* ---------- Framework ---------- */
@@ -882,24 +875,46 @@
   <div class="wrap">
     <div class="section-head">
       <h2>Who we work with</h2>
-      <p>Three kinds of minds, three different starting points, one framework underneath.</p>
+      <p>Four starting points. Choose the one that sounds like you.</p>
     </div>
-    <div class="audience-list">
-      <div class="audience-row">
-        <span class="audience-num">01</span>
-        <h3>Individuals</h3>
-        <p>Diagnosed or not, people who've spent years being told to try harder. We build focus and follow-through using the CLEAR Framework, not willpower.</p>
-      </div>
-      <div class="audience-row">
-        <span class="audience-num">02</span>
-        <h3>Founders &amp; executives</h3>
-        <p>Running on cognitive overload. The Founder Brain Audit gets under the hood of your decision fatigue before it costs you the business.</p>
-      </div>
-      <div class="audience-row">
-        <span class="audience-num">03</span>
-        <h3>Organisations</h3>
-        <p>Teams that need to actually perform. The Cognitive Load Organisational Model (CLOM) redesigns how work gets assigned, paced, and protected.</p>
-      </div>
+    <div class="start-grid">
+      <article class="start-card">
+        <h3>“I haven’t been diagnosed, but...”</h3>
+        <ul>
+          <li>I find it difficult to complete my tasks.</li>
+          <li>I’ve been called lazy more times than I can count.</li>
+          <li>I’m often inconsistent with plans.</li>
+          <li>I get bored easily.</li>
+        </ul>
+        <p>Have you been questioning your productivity for a while? Start with our free screeners. They don’t replace a medical diagnosis, but they point you to where you may need more care.</p>
+        <a href="#check-in" class="btn-primary btn-checkin">Take a free screener</a>
+      </article>
+      <article class="start-card">
+        <h3>“I’ve been diagnosed. What next?”</h3>
+        <ul>
+          <li>I finally have a name for it, but my days haven’t changed.</li>
+          <li>I know what to do, but I struggle to do it.</li>
+          <li>I feel stuck.</li>
+        </ul>
+        <p>A diagnosis explains a lot, but it doesn’t come with a manual. Let’s work out how your brain works and build support around it.</p>
+        <a href="https://calendly.com/filanioluwaseun45" class="btn-secondary" target="_blank" rel="noopener">Book a consultation</a>
+      </article>
+      <article class="start-card">
+        <h3>“I’m raising a neurodivergent child”</h3>
+        <ul>
+          <li>I’m having a tough time supporting my child with special needs.</li>
+          <li>My child has autism, ADHD, speech delay or other developmental needs.</li>
+          <li>I don’t know what kind of help to get first.</li>
+        </ul>
+        <p>You don’t have to figure it out alone. Our special needs educator is here to help.</p>
+        <a href="https://calendly.com/filanioluwaseun45" class="btn-secondary" target="_blank" rel="noopener">Book a consultation</a>
+      </article>
+      <article class="start-card">
+        <h3>For founders and organisations</h3>
+        <p class="start-q">How can understanding neurodivergent employees help us keep creative talent and improve our return on investment?</p>
+        <p>We help you understand how your employees’ brains work, build fairer recruitment processes and support your people to do their best work.</p>
+        <a href="https://calendly.com/filanioluwaseun45" class="btn-secondary" target="_blank" rel="noopener">Book your organisational mental health assessment</a>
+      </article>
     </div>
   </div>
 </section>
