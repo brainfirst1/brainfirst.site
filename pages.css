@@ -1,0 +1,63 @@
+/* Shared additions: navigation menu, guide pages, homepage discovery sections. Uses the existing brand tokens. */
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;}
+a:focus-visible,summary:focus-visible,.btn-primary:focus-visible{outline:3px solid var(--ochre-deep);outline-offset:3px;}
+.nav-links{gap:24px;}
+.nav-menu{display:none;position:relative;}
+.nav-menu summary{cursor:pointer;list-style:none;border:1px solid var(--line);padding:9px 14px;font-size:.88rem;border-radius:2px;}
+.nav-menu summary::-webkit-details-marker{display:none;}
+.nav-menu div{position:absolute;right:0;top:calc(100% + 10px);background:var(--bg);border:1px solid var(--line);min-width:230px;max-height:75vh;overflow:auto;box-shadow:0 16px 40px rgba(28,26,23,.14);}
+.nav-menu div a{display:block;padding:13px 18px;border-bottom:1px solid var(--line);}
+@media (max-width:1060px){.nav-links{display:none;}.nav-menu{display:block;margin-left:auto;margin-right:10px;}}
+@media (max-width:480px){nav .wrap{padding:0 14px;}nav .logo{font-size:.95rem;gap:6px;}.nav-menu summary{padding:8px 10px;}.nav-cta{padding:9px 10px;font-size:.8rem;}.nav-menu{margin-right:6px;}}
+@media (max-width:360px){nav .logo span{display:none;}}
+/* Brand text colours darkened slightly where needed so small text meets contrast guidance. */
+.nav-links a,.hero-trust,.section-head p,.quote-attr,.book-author,.footer-links,.footer-fine,.visual-caption{color:#6B655A;}
+.btn-primary{background:#8F5E18;}
+.btn-primary:hover{background:#764D12;}
+.btn-checkin{background:var(--teal);}
+.footer-links{flex-wrap:wrap;}
+.dotgrid span{display:block;}
+
+.page{max-width:760px;margin:0 auto;padding:28px 28px 72px;}
+.crumbs{font-size:.85rem;color:#6B655A;margin-bottom:28px;}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+.crumbs li+li::before{content:"/";margin-right:8px;color:var(--line);}
+.crumbs a{text-decoration:underline;}
+.page h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;}
+.answer{margin:24px 0;border-left:4px solid var(--ochre);background:var(--card);padding:20px 22px;font-size:1.08rem;line-height:1.65;}
+.byline{font-size:.83rem;color:#6B655A;line-height:1.7;margin:18px 0;}
+.prose p,.prose li{line-height:1.7;color:#3A362F;}
+.prose p{margin:0 0 16px;}
+.prose h2{font-size:1.55rem;line-height:1.25;margin:42px 0 14px;}
+.prose h3{font-size:1.2rem;margin:24px 0 10px;}
+.prose ul,.prose ol{padding-left:22px;margin:0 0 18px;}
+.prose li{margin-bottom:6px;}
+.prose a,.refs a{color:var(--teal);text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere;}
+.prose img{margin:20px 0;height:auto;}
+.prose blockquote{margin:20px 0;padding-left:18px;border-left:3px solid var(--line);font-style:italic;}
+.faq h3{font-size:1.1rem;margin:22px 0 6px;}
+.next{margin:48px 0 0;background:var(--teal);color:var(--bg);padding:30px 28px;}
+.next h2{font-size:1.4rem;margin:0 0 10px;}
+.next p{color:#DCEAE6;line-height:1.6;margin-bottom:18px;}
+.next a{display:inline-block;background:var(--bg);color:var(--ink);padding:12px 20px;border-radius:2px;margin:0 10px 10px 0;font-weight:500;}
+.refs{font-size:.92rem;line-height:1.6;padding-left:20px;}
+.disclaimer{font-size:.85rem;line-height:1.6;color:#6B655A;border-top:1px solid var(--line);padding-top:16px;margin-top:36px;}
+.cards{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
+.cards li{background:var(--bg);margin:0;}
+.cards a{display:block;height:100%;padding:18px;text-decoration:none;color:var(--ink);}
+.cards a:hover{background:var(--card);}
+.cards strong{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:1.1rem;margin-bottom:6px;}
+.cards span{display:block;font-size:.88rem;line-height:1.5;color:#5E584D;}
+.home-block{padding:76px 0;border-bottom:1px solid var(--line);}
+.home-block h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:16px;}
+.home-block h3{font-size:1.15rem;margin-bottom:8px;}
+.home-block p,.home-block li{line-height:1.65;color:#3A362F;}
+.home-block .cards{margin-top:28px;}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;margin-top:28px;}
+.facts ul{padding-left:18px;margin:0;}
+.home-block a.text{color:var(--teal);text-decoration:underline;}
+/* Breadcrumbs are a <nav> too: undo the sticky header styling. */
+nav.crumbs{position:static;border:0;background:none;backdrop-filter:none;z-index:auto;}
+.page .answer{margin:24px 0;}
+.crumbs ol{padding-left:0;margin:0;}.prose .crumbs li{margin:0;line-height:1.6;}.prose .cards{padding-left:0;}.prose .refs{padding-left:20px;}
